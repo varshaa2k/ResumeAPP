@@ -1,0 +1,74 @@
+body {
+    font-family: Arial, sans-serif;
+}
+.card {
+    transition: transform 0.3s;
+}
+.card:hover {
+    transform: scale(1.05);
+}
+/* Star Ratings */
+.stars i {
+    font-size: 20px;
+    margin: 3px;
+}
+
+/* Progress Bar */
+.progress-bar {
+    transition: width 0.6s ease;
+}
+
+/* Qualification section */
+#qualification {
+    
+    padding: 50px 20px;
+}
+
+/* Timeline styling */
+.timeline {
+    position: relative;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.timeline-items {
+    display: flex;
+    align-items: center;
+    margin: 20px 0;
+    position: relative;
+}
+
+
+
+.timeline-content h4 {
+
+    margin-bottom: 10px;
+}
+
+.timeline-content p {
+    
+    color: #555;
+}
+
+
+/* Contact Section Styling */
+#contact {
+    background: #f5f5f5;
+    color: #333;
+    padding: 60px 20px;
+}
+
+.contact-details p {
+    margin-bottom: 10px;
+    line-height: 1.6;
+}
+
+.contact-details a {
+    color: #007bff;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.contact-details a:hover {
+    color: #0056b3;
+}
